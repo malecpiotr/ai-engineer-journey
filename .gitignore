@@ -1,0 +1,13 @@
+# Środowisko wirtualne
+venv
+.venv
+# Pliki Pythona
+__pycache__
+.pyc
+# Sekrety (klucze API itp.) - nigdy do repo
+.env
+# Wyniki generowane przez skrypty
+week-01dataclean
+# Edytor  system
+.vscode
+.DS_Store

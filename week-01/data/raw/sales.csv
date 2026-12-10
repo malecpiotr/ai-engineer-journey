@@ -1,0 +1,33 @@
+order_id,order_date,product,category,quantity,unit_price,customer_id
+1001,2026-11-02,Laptop Pro 14,Elektronika,1,4299.00,C-101
+1002,2026-11-02,Mysz bezprzewodowa, elektronika,2,89.99,C-102
+1003,03.11.2026,Klawiatura mechaniczna,Elektronika,,249.00,C-103
+1004,2026-11-03,Monitor 27",Elektronika,1,1199.00,
+1005,2026-11-04,Laptop Pro 14,Elektronika,1,4299.00,C-101
+1005,2026-11-04,Laptop Pro 14,Elektronika,1,4299.00,C-101
+1006,05.11.2026,Biurko regulowane, Meble,1,1499.00,C-105
+1007,2026-11-05,Krzesło ergonomiczne,Meble,2,899.00,C-106
+1008,2026-11-06,Mysz bezprzewodowa,Elektronika,1,89.99,C-102
+1009,07.11.2026,Monitor 27",Elektronika,1,,C-107
+1010,2026-11-07,Laptop Pro 14,Elektronika,1,4299.00,C-108
+1011,2026-11-08,Biurko regulowane,Meble,,1499.00,C-105
+1012,09.11.2026,Klawiatura mechaniczna,Elektronika,3,249.00,C-109
+1013,2026-11-09,Hub USB-C,Elektronika,2,149.00,C-110
+1014,2026-11-10,Hub USB-C,Elektronika,2,149.00,C-110
+1014,2026-11-10,Hub USB-C,Elektronika,2,149.00,C-110
+1015,11.11.2026,Krzesło ergonomiczne,MEBLE,1,899.00,C-111
+1016,2026-11-11,Mysz bezprzewodowa,Elektronika,5,89.99,
+1017,2026-11-12,Monitor 27",Elektronika,1,1199.00,C-112
+1018,13.11.2026,Laptop Pro 14,elektronika,1,4299.00,C-113
+1019,2026-11-13,Biurko regulowane,Meble,1,1499.00,C-114
+1020,2026-11-14,Klawiatura mechaniczna,Elektronika,1,249.00,C-115
+1021,15.11.2026,Mysz bezprzewodowa,Elektronika,,89.99,C-116
+1022,2026-11-15,Hub USB-C,Elektronika,4,149.00,C-117
+1023,2026-11-16,Monitor 27",Elektronika,2,1199.00,C-118
+1024,17.11.2026,Krzesło ergonomiczne,Meble,1,899.00,C-119
+1025,2026-11-17,Laptop Pro 14,Elektronika,1,4299.00,C-120
+1026,2026-11-18,Biurko regulowane,Meble,1,,C-121
+1027,19.11.2026,Mysz bezprzewodowa,Elektronika,3,89.99,C-122
+1028,2026-11-19,Klawiatura mechaniczna,Elektronika,2,249.00,C-123
+1029,2026-11-20,Hub USB-C,Elektronika,1,149.00,C-124
+1030,21.11.2026,Monitor 27",Elektronika,1,1199.00,C-125
